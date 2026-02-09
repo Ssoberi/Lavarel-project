@@ -1,1 +1,1 @@
-<h1>HELLO LARAVEL</h1>
+<h1>HELLO LARAVEL!</h1>
